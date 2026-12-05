@@ -3,11 +3,17 @@
     "name": "Acu",
     "author": "neigefeu",
     "creators": ["neigefeu"],
-    "verifier": "mrnoob1305",
-    "verification": "https://youtu.be/2fsHukCLnnI?si=DKgtYQIX4EhRfSEl",
-    "percentToQualify": "100",
+    "verifier": "zArctic",
+    "verification": "https://www.youtube.com/watch?v=hDxIvmsbCL0",
+    "percentToQualify": "63",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "mrnoob1305",
+            "link": "https://youtu.be/2fsHukCLnnI?si=DKgtYQIX4EhRfSEl",
+            "percent": 100,
+            "hz": 60
+        },
         {
             "user": "Cyan8",
             "link": "https://youtu.be/b5IcF77SAS0",
