@@ -3,11 +3,17 @@
     "name": "Bloodbath",
     "author": "Riot",
     "creators": ["Riot", "weoweoteo", "Vermillion", "Michigun", "Evasium", "Crack", "ASonicMen", "Etzer", "Havok", "Giron", "Ggb0y"],
-    "verifier": "Cyan8",
-    "verification": "https://www.youtube.com/watch?v=OS6CFdzJI38",
+    "verifier": "zArctic",
+    "verification": "https://www.youtube.com/watch?v=WQ5tthDSLBI",
     "percentToQualify": "100",
     "password": "Free to copy",
     "records": [
+       { 
+            "user": "Cyan8",
+            "link": "https://www.youtube.com/watch?v=OS6CFdzJI38",
+            "percent": 100,
+            "hz": 60
+       }
        { 
             "user": "sxollar",
             "link": "https://www.youtube.com/watch?v=EgMZra4U4bw",
