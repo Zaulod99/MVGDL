@@ -3,11 +3,17 @@
     "name": "Cataclysm",
     "author": "Ggb0y",
     "creators": ["Ggb0y"],
-    "verifier": "Cyan8",
-    "verification": "https://youtu.be/kprOtGLzh4c",
-    "percentToQualify": "100",
-    "password": "Free To Copy",
+    "verifier": "zArctic",
+    "verification": "https://www.youtube.com/watch?v=Pnc5Pqh1D3Y",
+    "percentToQualify": "63",
+    "password": "666777",
     "records": [
+        {
+            "user": "Cyan8",
+            "link": "https://youtu.be/kprOtGLzh4c",
+            "percent": 100,
+            "hz": 60
+        },
         {
             "user": "Lazuli",
             "link": "https://www.youtube.com/watch?v=xjdjmQLlbTM",
