@@ -8,6 +8,11 @@
     "percentToQualify": "100",
     "password": "Free to copy",
     "records": [
-       
+       { 
+            "user": "sxollar",
+            "link": "https://www.youtube.com/watch?v=EgMZra4U4bw",
+            "percent": 100,
+            "hz": 60
+       }
     ]
 }
