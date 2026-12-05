@@ -8,5 +8,12 @@
     "percentToQualify": "100",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "zArctic",
+            "link": "https://www.youtube.com/watch?v=uuSZBLhushs",
+            "percent": 100,
+            "hz": 120
+        }
+        
     ]
 }
