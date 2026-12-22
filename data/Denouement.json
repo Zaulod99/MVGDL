@@ -19,6 +19,12 @@
             "link": "https://www.youtube.com/watch?v=GB21ZAOB17c",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "DeltasideGD",
+            "link": "https://www.youtube.com/watch?v=ec0lOhCOvkY",
+            "percent": 100,
+            "hz": -40
         }
     ]
 }
